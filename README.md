@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:429e7013 t:2026-12-07T11:44:59.336Z a:reviewed codebase b:2184 -->
+<!-- s:e741a5d9 t:2026-12-07T11:45:14.667Z a:updated documentation b:1533 -->
 <!-- autobot:end -->
