@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:d01aa75c t:2026-12-07T11:43:40.895Z a:cache optimization b:193 -->
+<!-- s:963ebc77 t:2026-12-07T11:43:48.539Z a:updated test coverage b:529 -->
 <!-- autobot:end -->
