@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:478fa13a t:2026-12-07T11:44:04.998Z a:updated dependencies b:8539 -->
+<!-- s:3a2e9e32 t:2026-12-07T11:44:11.326Z a:enhanced logging b:5195 -->
 <!-- autobot:end -->
