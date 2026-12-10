@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:9a5019ba t:2026-12-10T03:34:46.162Z a:schema migration b:9013 -->
+<!-- s:b5dc2e15 t:2026-12-10T04:58:08.658Z a:reviewed codebase b:1503 -->
 <!-- autobot:end -->
