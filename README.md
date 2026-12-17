@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:25c1e35c t:2026-12-16T19:55:18.965Z a:improved performance b:4482 -->
+<!-- s:d04ad25d t:2026-12-17T15:26:29.707Z a:improved error handling b:5630 -->
 <!-- autobot:end -->
