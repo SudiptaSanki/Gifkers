@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:4e2a7879 t:2026-12-17T15:26:39.022Z a:performance profiling b:6281 -->
+<!-- s:8a393227 t:2026-12-17T15:26:49.089Z a:analyzed metrics b:6616 -->
 <!-- autobot:end -->
