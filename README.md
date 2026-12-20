@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:94f82097 t:2026-12-20T14:55:00.383Z a:debugged issue b:7346 -->
+<!-- s:84b234e1 t:2026-12-20T18:13:01.017Z a:deployment config b:7315 -->
 <!-- autobot:end -->
