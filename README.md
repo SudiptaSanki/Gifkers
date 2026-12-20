@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:6fe8d9ef t:2026-12-20T14:54:37.595Z a:optimized queries b:1838 -->
+<!-- s:e54a9df9 t:2026-12-20T14:54:44.623Z a:debugged issue b:1158 -->
 <!-- autobot:end -->
