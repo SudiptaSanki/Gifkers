@@ -163,5 +163,5 @@ python -m pytest -v --tb=short
 [MIT](LICENSE)
 
 <!-- autobot:start -->
-<!-- s:7ee5c354 t:2026-12-31T15:12:55.227Z a:security audit b:9542 -->
+<!-- s:b4246c3f t:2027-01-01T09:54:09.747Z a:cleaned up tests b:9855 -->
 <!-- autobot:end -->
